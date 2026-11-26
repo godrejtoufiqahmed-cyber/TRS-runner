@@ -1,0 +1,6 @@
+{
+  "name": "Run",
+  "description": "Running log, live run stopwatch, and pace & split planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
